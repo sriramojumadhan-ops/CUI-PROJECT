@@ -1,0 +1,11 @@
+1,Single,1000.0,false
+2,Single Ac,2000.0,false
+3,Double,2000.0,false
+4,Double Ac,4000.0,false
+5,Triple,3000.0,false
+6,Triple Ac,6000.0,false
+7,Quad,4000.0,false
+8,Quad Ac,7000.0,false
+9,Deluxe Single(Ac),3000.0,false
+10,Deluxe Double(Ac),6000.0,false
+11,Deluxe Quad (Ac),10000.0,false

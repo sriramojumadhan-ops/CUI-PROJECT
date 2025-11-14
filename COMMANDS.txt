@@ -1,0 +1,36 @@
+CREATE TABLE EMPLOYEESINFO (
+    EMPLOYEE_ID    NUMBER(6),
+    FIRST_NAME     VARCHAR2(20),
+    LAST_NAME      VARCHAR2(25),
+    EMAIL          VARCHAR2(20),
+    PHONE_NUMBER   VARCHAR2(20),
+    JOBLocation    VARCHAR2(20),
+    SALARY         VARCHAR2(10),
+    DEPTID  int);
+
+CREATE TABLE EMPLOYEESINFO (
+    EMPLOYEE_ID    NUMBER(6),
+    FIRST_NAME     VARCHAR2(20),
+    LAST_NAME      VARCHAR2(25),
+    EMAIL          VARCHAR2(20),
+    PHONE_NUMBER   VARCHAR2(20),
+    JOBLocation    VARCHAR2(20),
+    SALARY         VARCHAR2(10),
+    DEPARTMENT_ID  NUMBER(4)
+);
+
+INSERT INTO EMPLOYEESINFO VALUES(101,'Ravi','Kumar','ravi.@gmail.com','9876543210','Hyderabad','45000',10);
+
+
+INSERT INTO EMPLOYEESINFO VALUES(102, 'Sita', 'Reddy', 'sita@gmail.com', '9876501234', 'Chennai', '50000', 20);
+INSERT INTO EMPLOYEESINFO VALUES(103, 'Arjun', 'Patel', 'arjun@gmail.com', '9876512345', 'Bangalore', '55000', 30);
+INSERT INTO EMPLOYEESINFO VALUES(104, 'Lakshmi', 'Devi', 'lakshmi@gmail.com', '9876523456', 'Mumbai', '60000', 40);
+INSERT INTO EMPLOYEESINFO VALUES(105, 'Kiran', 'Naidu', 'kiran@gmail.com', '9876534567', 'Delhi', '70000', 50);
+
+Select * from EMPLOYEESINFO order by FIRST_NAME asc;
+
+Alter table EMPLOYEESINFO add gender VARCHAR2(10); 
+Alter table EMPLOYEESINFO rename column gender to age;
+Alter table EMPLOYEESINFO modify column age to varchar2(8); // used  modify datatype of column;
+
+UPDATE Setempinfo  set age=30 where EMPLOYEE_ID=1;
